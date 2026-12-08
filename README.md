@@ -196,6 +196,7 @@ SHOP=orlant-gujfiai0.myshopify.com python3 scripts/setup-pages.py
 SHOP=orlant-gujfiai0.myshopify.com python3 scripts/setup-feature-points.py  # catalogue feature fields for the point-form list
 SHOP=… MEDIA_DIR=/tmp/orlant-media python3 scripts/upload-placeholder-media.py
 SHOP=… FILE=path/to/logo.svg      python3 scripts/upload-brand-files.py
+SHOP=… python3 scripts/replace-product-media.py m6l m6s   # swap a product's images for orlant-assets/web/<handle>
 SHOP=… python3 scripts/setup-sample-data.py   # test products — do not run on production
 ```
 

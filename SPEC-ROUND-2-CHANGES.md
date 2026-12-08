@@ -565,6 +565,9 @@ doesn't get taller than the screen.
 
 ## New questions for the client
 
+> **Moved to `CLIENT-QUESTIONS-ROUND-3.md`** (draft, not sent), together with
+> the questions about the redesigned M6.
+
 They asked for questions in one batch, so these wait for the next round
 rather than going out now.
 
