@@ -520,9 +520,10 @@ Proposed order (from the H2 catalogue):
 | 5 | Bidirectional resistance protection | all |
 | 6 | LED panel light (3-tone on M6) | all |
 | 7 | Ioniser | all |
-| 8 | UV disinfection | M5, M6 |
+| 8 | UV disinfection (M5) / plasma sterilisation (M6, brochure, Dec 2026) | M5, M6 |
 | 9 | Mobile app control | M5, M6 |
 | 10 | Function display | M5, M6 |
+| 10a | Eco mode | M6 (brochure, Dec 2026), X6S |
 | 11 | Multiple support | D6 |
 | 12 | Voice control | M6 |
 | 13 | Ultra-thin 15 cm design | M6 |

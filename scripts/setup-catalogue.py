@@ -61,11 +61,13 @@ COMMON_LIFT = ['lifting-height-control', 'one-touch-rising']
 # is not listed for any model in the catalogue, so its icon is not shown.
 # M6 poles are "x6", which no pole-extend icon matches, so none is shown.
 FEATURES = {
+    # Redesigned M6 (Dec 2026): brochure spec — plasma sterilisation (no icon
+    # supplied for it, so the UV icon is dropped) and eco mode.
     'M6L': ['ec-blowers-high-speed', 'ec-blowers-6', 'cross-flow-wind', 'ptc-heater-4', 'double-layer-frame',
-            'uv-disinfection', 'negative-oxygen-anion', *COMMON_LIFT, 'overweight-alarm-55kg', 'voice-control',
+            'negative-oxygen-anion', *COMMON_LIFT, 'overweight-alarm-55kg', 'eco-mode', 'voice-control',
             'app-monitoring', 'led-panel-light-3-tone'],
     'M6S': ['ec-blowers-high-speed', 'ec-blowers-4', 'cross-flow-wind', 'ptc-heater-4', 'double-layer-frame',
-            'uv-disinfection', 'negative-oxygen-anion', *COMMON_LIFT, 'overweight-alarm-55kg', 'voice-control',
+            'negative-oxygen-anion', *COMMON_LIFT, 'overweight-alarm-55kg', 'eco-mode', 'voice-control',
             'app-monitoring', 'led-panel-light-3-tone'],
     'M5L': ['ec-blowers-high-speed', 'ec-blowers-6', 'cross-flow-wind', 'ptc-heater-4', 'double-layer-frame',
             'uv-disinfection', 'negative-oxygen-anion', *COMMON_LIFT, 'overweight-alarm-45kg', 'app-monitoring',

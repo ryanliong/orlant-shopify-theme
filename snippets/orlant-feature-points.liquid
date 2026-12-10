@@ -39,6 +39,7 @@
   {%- if steril == 'UV' -%}<li>UV disinfection</li>{%- elsif steril == 'Plasma' -%}<li>Plasma sterilisation</li>{%- endif -%}
   {%- if mf.app_control.value == true -%}<li>Mobile app control</li>{%- endif -%}
   {%- if mf.function_display.value == true -%}<li>Function display</li>{%- endif -%}
+  {%- if mf.eco_mode.value == true -%}<li>Eco mode</li>{%- endif -%}
   {%- if mf.multiple_support.value == true and multiple_support_label != blank -%}<li>{{ multiple_support_label }}</li>{%- endif -%}
   {%- if mf.voice_control.value == true -%}<li>Voice control</li>{%- endif -%}
   {%- if thin != blank -%}<li>Ultra-thin {{ thin }} cm body</li>{%- endif -%}

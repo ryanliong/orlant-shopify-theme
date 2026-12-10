@@ -2,36 +2,40 @@
 
 **Status: draft, not sent.** Collecting questions so they go to the client in
 one batch, as they asked. Items 1–3 come from the new M6 renders (December
-drop); items 4–7 were held over from earlier work.
+drop); items 4–6 were held over from earlier work.
+
+Settled by the agency, not asked: the new M6 follows the brochure's
+specifications; prices and SKU codes stay unchanged until other things are
+finalised. Also dropped: whether the catalogue's "core components" (62 dB(A)
+motor, 49-strand 304 cables) apply to every model. The brochure lists them
+on every model's page.
 
 ---
 
 Thank you for the new M6S and M6L images. We have replaced the M6S and M6L
-product photos on the website with them, and kept the existing specifications
-and prices for now. A few things to confirm:
+product photos on the website with them, and updated the specifications to
+the brochure: plasma sterilisation (in place of UV disinfection) and eco mode.
+Two points in the brochure need confirming:
 
 ## New M6S and M6L
 
-**1. Are the specifications the same as the current M6S and M6L?**
-The new design has a different drying frame and a digital display on the
-unit. The website currently shows the H2 catalogue specifications:
+**1. Do these catalogue features still apply to the new M6?**
+The H2 catalogue lists them for the M6, but the brochure page does not. They
+are still shown on the website for now:
+- Bidirectional resistance protection
+- Function display (the new renders show a display on the unit)
+- Ultra-thin 15 cm body
+- Ioniser
+
+**2. How many EC blowers and poles does the new M6 have?**
+The brochure gives two different answers. The feature icons say "EC blowers
+×4" and "2.3 m 4+3 pole extend" for both sizes, while the photo captions say
+"6 Blowers + 4 Heaters" and "6 pole". The website currently shows:
 
 | | M6S | M6L |
 |---|---|---|
-| Unit length | 996 mm | 1296 mm |
-| Poles | 1110–1770 mm × 6 | 1410–2270 mm × 6 |
 | EC cross-flow blowers | 4 | 6 |
-| PTC heaters | 4 | 4 |
-| Overweight alarm | 55 kg | 55 kg |
-| Ultra-thin design | 15 cm | 15 cm |
-| Also | Bidirectional resistance protection, UV + ioniser, 3-tone LED panel light, mobile app, voice control, function display | same |
-
-Please tell us anything that has changed, and anything new to mention (for
-example, does the display now show the temperature?).
-
-**2. Have the prices or SKU codes changed?**
-The website shows the catalogue retail prices: M6S $1,299 and M6L $1,399.
-If the new version has different prices or SKU codes, please send them.
+| Poles | 6, extending 1110–1770 mm | 6, extending 1410–2270 mm |
 
 **3. Do you have installation photos of the new M6?**
 The product pages now show only the new renders. Your earlier installation
@@ -48,12 +52,7 @@ D6 feature list until we can describe it accurately.
 The website header and footer are dark, so a white (light) version of the
 Orlant logo is needed as well as the dark version (vector file, SVG or AI).
 
-**6. Do the catalogue's "core components" apply to every model?**
-Page 6 of the H2 catalogue describes the 62 dB(A) DC motor and the
-49-strand 304 stainless steel cable assembly. The website presents these as
-range-wide. Please confirm, or tell us which models they apply to.
-
-**7. Privacy policy (for your information).**
+**6. Privacy policy (for your information).**
 The mailing list sign-up links to your privacy policy, as Singapore's PDPA
 expects. The site currently shows the policy set up in Shopify; please check
 it, or send yours to replace it.

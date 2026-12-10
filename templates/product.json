@@ -214,8 +214,8 @@
             "image": "shopify://shop_images/orlant-fn-uv-ioniser.jpg",
             "icon": "sparkle",
             "eyebrow": "Hygiene",
-            "heading": "UV disinfection and ioniser",
-            "text": "<p>On the M5 and M6, UV disinfection and a negative-ion ioniser work on the load while it dries. The D6 has the ioniser.</p>",
+            "heading": "Sterilisation and ioniser",
+            "text": "<p>The M6 has plasma sterilisation and the M5 UV disinfection, each with a negative-ion ioniser, working on the load while it dries. The D6 has the ioniser.</p>",
             "requires": "sterilisation"
           }
         },
